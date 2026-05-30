@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TestSuitmedia</string>
+    <string name="input_name">Name</string>
+    <string name="input_sentence">Palindrome</string>
+    <string name="check">CHECK</string>
+    <string name="next">NEXT</string>
+    <string name="welcome">Welcome</string>
+    <string name="title">Rayhan</string>
+    <string name="select_user_name">Select User Name</string>
+    <string name="choose_user">Choose User</string>
+    <string name="second_string">Second Screen</string>
+    <string name="third_string">Third Screen</string>
+</resources>
